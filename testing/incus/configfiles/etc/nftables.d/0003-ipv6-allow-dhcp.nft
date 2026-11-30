@@ -1,0 +1,6 @@
+table inet filter {
+        chain input {
+                udp sport 546 accept comment "DHCPv6 all"
+                udp dport 547 accept comment "DHCPv6 all"
+        }
+}

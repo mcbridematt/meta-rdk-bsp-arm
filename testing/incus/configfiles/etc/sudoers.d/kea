@@ -1,0 +1,1 @@
+kea  ALL=(ALL) NOPASSWD: /sbin/ip

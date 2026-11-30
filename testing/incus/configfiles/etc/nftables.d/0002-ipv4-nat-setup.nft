@@ -1,0 +1,11 @@
+table inet filter {
+        chain forward {
+                ip saddr 100.64.65.0/24 accept
+                ip daddr 100.64.65.0/24 accept
+        }
+}
+table nat {
+        chain postrouting {
+                ip saddr 100.64.65.0/24 masquerade
+        }
+}
