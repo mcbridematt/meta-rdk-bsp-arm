@@ -6,7 +6,7 @@
     <remote name="openembedded" fetch="https://git.openembedded.org"/>
     <default remote="cmf" revision="rdkb-2026q3-kirkstone" sync-j="2"/>
     <include name="oe-layers.xml"/>
-    <project name="rdkcentral/meta-rdk-bsp-arm" remote="github" path="meta-rdk-bsp-arm" revision="rdkb-2026q3-kirkstone"/>
+    <project name="mcbridematt/meta-rdk-bsp-arm" remote="github" path="meta-rdk-bsp-arm" revision="rdkb-2026q3-kirkstone"/>
     <project name="rdk/components/generic/rdk-oe/meta-cmf" path="meta-cmf"/>
     <project name="rdk/components/generic/rdk-oe/meta-cmf-broadband" path="meta-cmf-broadband"/>
     <project name="rdk/components/generic/rdk-oe/meta-cmf-mesh" path="meta-cmf-mesh"/>
